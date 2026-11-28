@@ -1,0 +1,7 @@
+## Salin file ini jadi android/local.properties (file itu di-gitignore).
+## Flutter biasanya mengisi sdk.dir dan flutter.sdk otomatis saat `flutter pub get`.
+sdk.dir=/path/to/Android/sdk
+flutter.sdk=/path/to/flutter
+
+## Google Maps API key (Maps SDK for Android). Restrict key di Google Cloud Console.
+MAPS_API_KEY=YOUR_GOOGLE_MAPS_API_KEY

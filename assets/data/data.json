@@ -1,0 +1,12 @@
+{
+    "profile": {
+      "name": "Demo User",
+      "email": "demo.user@example.com"
+      
+    },
+    "journeyStats": {
+      "walking": 1,
+      "cycling": 1,
+      "bus": 1
+    }
+  }

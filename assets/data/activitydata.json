@@ -1,0 +1,70 @@
+{
+  "dailyHistory": [
+    {
+      "date": "2024-11-30",
+      "walking": 57,
+      "cycling": 15,
+      "bus": 2
+    },
+    {
+      "date": "2024-11-29",
+      "walking": 8,
+      "cycling": 6,
+      "bus": 3
+    },
+    {
+      "date": "2024-11-28",
+      "walking": 10,
+      "cycling": 7,
+      "bus": 5
+    },
+    {
+      "date": "2024-11-27",
+      "walking": 12,
+      "cycling": 4,
+      "bus": 0
+    },
+    {
+      "date": "2024-11-26",
+      "walking": 5,
+      "cycling": 12,
+      "bus": 8
+    },
+    {
+      "date": "2024-11-25",
+      "walking": 7,
+      "cycling": 10,
+      "bus": 6
+    },
+    {
+      "date": "2024-11-24",
+      "walking": 15,
+      "cycling": 20,
+      "bus": 10
+    },
+    {
+      "date": "2024-11-23",
+      "walking": 9,
+      "cycling": 8,
+      "bus": 3
+    },
+    {
+      "date": "2024-11-22",
+      "walking": 6,
+      "cycling": 5,
+      "bus": 4
+    },
+    {
+      "date": "2024-11-21",
+      "walking": 14,
+      "cycling": 16,
+      "bus": 7
+    },
+    {
+      "date": "2024-11-20",
+      "walking": 11,
+      "cycling": 9,
+      "bus": 5
+    }
+  ]
+}
