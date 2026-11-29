@@ -1,8 +1,6 @@
 # carbonéa
 
-carbonéa is a Flutter mobile app that tracks how you get around and shows how much carbon you avoided by not driving. Pick a way of moving (walking, cycling or bus), start an activity, and the app follows your route on a map and records the distance, duration, calories burned and carbon reduced.
-
-No longer actively developed.
+carbonéa is a Flutter mobile app that tracks how you get around and shows how much carbon you avoided by not driving. Pick a way of moving (walking, cycling or bus), start an activity, and the app follows your route on a map and records the distance, duration, calories burned and carbon reduced. No longer actively developed.
 
 ## Features
 
